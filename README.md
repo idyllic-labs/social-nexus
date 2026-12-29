@@ -166,6 +166,6 @@ bun run check
 
 `bun run pictures` draws the diagrams again from the program.
 
-## Licence
+## License
 
 [MIT](LICENSE). Made by William Chen at [Idyllic Labs](https://idylliclabs.com). Everyone in the examples is invented.
