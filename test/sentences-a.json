@@ -1,0 +1,502 @@
+[
+ {
+  "text": "Would love a chance to help paint a mural somewhere, if any wall's going begging.",
+  "label": "wants to give",
+  "about": "mural"
+ },
+ {
+  "text": "If the library ever wants someone to read to the little ones, I'd jump at the chance.",
+  "label": "wants to give",
+  "about": "reading"
+ },
+ {
+  "text": "Our street party raised more than we expected for the playground.",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "The allotment meeting ran two hours over, as per.",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "In my opinion the new cycle lane is a waste of money.",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "I'm going to teach myself the ukulele this year, or so I keep telling myself.",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "Need somebody who can read old German handwriting to help with my gran's letters.",
+  "label": "needs",
+  "about": "translator"
+ },
+ {
+  "text": "I'd never lend my truck to anyone, not after last time.",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "Our old sewing machine belonged to my great-aunt, who never once oiled it.",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "We're still a drummer short, so if you can keep a beat please come and find me after supper.",
+  "label": "needs",
+  "about": "drummer"
+ },
+ {
+  "text": "Is there a decent mechanic on this street who'd take a quick listen to my brakes?",
+  "label": "needs",
+  "about": "mechanic"
+ },
+ {
+  "text": "Has anyone got a ladder I could borrow till Sunday?",
+  "label": "needs",
+  "about": "ladder"
+ },
+ {
+  "text": "Scrap what I said about needing a lift on Thursday, the appointment's been cancelled.",
+  "label": "withdrawn",
+  "about": "lift"
+ },
+ {
+  "text": "My courgettes have come to nothing this year, not a single one.",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "I've been practising my fiddle all winter and I'm itching to play for an audience, so where can I do it?",
+  "label": "wants to give",
+  "about": "fiddle"
+ },
+ {
+  "text": "Not to boast, but I'm pretty handy with a flat tyre, so knock anytime.",
+  "label": "offers",
+  "about": "repair"
+ },
+ {
+  "text": "Retired maths teacher here, rather missing the classroom and hoping somebody would like lessons from me.",
+  "label": "wants to give",
+  "about": "maths"
+ },
+ {
+  "text": "I can hem trousers for the price of a coffee.",
+  "label": "offers",
+  "about": "hemming"
+ },
+ {
+  "text": "Somebody's left their bins out again and the foxes have had a party.",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "The choir sang beautifully, even if the organ didn't.",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "We've got a projector gathering dust, borrow it for your film night.",
+  "label": "offers",
+  "about": "projector"
+ },
+ {
+  "text": "I'd love someone to chat with me in Portuguese for half an hour a week before I move to Porto.",
+  "label": "needs",
+  "about": "portuguese"
+ },
+ {
+  "text": "If it's any use, the church hall kitchen can be had on Monday evenings at no charge.",
+  "label": "offers",
+  "about": "kitchen"
+ },
+ {
+  "text": "I'm driving to the tip Saturday anyway, so chuck your stuff in if you like.",
+  "label": "offers",
+  "about": "lift"
+ },
+ {
+  "text": "Looking for a patient soul to teach my dad how to video call on his new phone.",
+  "label": "needs",
+  "about": "tutor"
+ },
+ {
+  "text": "I'll sit with your mum on Wednesdays if you need a breather.",
+  "label": "offers",
+  "about": "sitting"
+ },
+ {
+  "text": "Does anyone know their way around a 3D printer, because mine's just spitting spaghetti?",
+  "label": "needs",
+  "about": "troubleshooting"
+ },
+ {
+  "text": "Hoping to find a youth group that'd let me coach a bit of cricket.",
+  "label": "wants to give",
+  "about": "cricket"
+ },
+ {
+  "text": "The residents' committee would be grateful for a volunteer minute-taker at next month's meeting.",
+  "label": "needs",
+  "about": "minutes"
+ },
+ {
+  "text": "Someone gave us a lovely cot when the twins arrived, which was so kind.",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "Ignore my plea for a plumber, turns out I'd just left a valve shut.",
+  "label": "withdrawn",
+  "about": "plumber"
+ },
+ {
+  "text": "Honestly, nobody on this road knows how to park.",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "My pickup's yours for hauling mulch as long as you bring it back with gas in it.",
+  "label": "offers",
+  "about": "truck"
+ },
+ {
+  "text": "All sorted for the ladder now, thanks everyone!",
+  "label": "withdrawn",
+  "about": "ladder"
+ },
+ {
+  "text": "I made a lemon tart and it actually set for once.",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "Why do tents never go back in the bag they came in?",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "Dog walking's off the table from next week, my back's had enough.",
+  "label": "withdrawn",
+  "about": "dog walking"
+ },
+ {
+  "text": "I reckon the chess club has gotten a bit too serious.",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "Once my exams are done I could tutor a bit of chemistry, if anyone's interested.",
+  "label": "offers",
+  "about": "chemistry"
+ },
+ {
+  "text": "Is there an open mic round here? I've got ten minutes of stand-up burning a hole in my pocket.",
+  "label": "wants to give",
+  "about": "comedy"
+ },
+ {
+  "text": "Our hens need somewhere to stay while the coop gets rebuilt, any takers?",
+  "label": "needs",
+  "about": "coop"
+ },
+ {
+  "text": "My sister's a vet and she says the same thing about chocolate and dogs.",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "Spare courgettes on my front step, take as many as you can carry.",
+  "label": "offers",
+  "about": "courgette"
+ },
+ {
+  "text": "The cot's been collected, so please stop messaging about it.",
+  "label": "withdrawn",
+  "about": "cot"
+ },
+ {
+  "text": "Our ceilidh band is hungry for gigs, so please think of us for your summer do.",
+  "label": "wants to give",
+  "about": "band"
+ },
+ {
+  "text": "I don't suppose someone could lend me a tent for the scout weekend?",
+  "label": "needs",
+  "about": "tent"
+ },
+ {
+  "text": "We found our drummer, cheers.",
+  "label": "withdrawn",
+  "about": "drummer"
+ },
+ {
+  "text": "My boiler's making a horrible banging noise and I haven't a clue, can a plumber-minded person pop round?",
+  "label": "needs",
+  "about": "plumber"
+ },
+ {
+  "text": "Our driveway's empty all August, park there if it helps.",
+  "label": "offers",
+  "about": "driveway"
+ },
+ {
+  "text": "They're showing an old western at the community centre, apparently.",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "Anyone who wants sourdough starter can have a jar from me on Friday.",
+  "label": "offers",
+  "about": "starter"
+ },
+ {
+  "text": "I'm afraid I can no longer offer the maths lessons as my shifts have changed.",
+  "label": "withdrawn",
+  "about": "maths"
+ },
+ {
+  "text": "There's soup on and an extra chair.",
+  "label": "offers",
+  "about": "soup"
+ },
+ {
+  "text": "Gonna need a pressure washer before the in-laws see that patio, hit me up if you have one.",
+  "label": "needs",
+  "about": "washer"
+ },
+ {
+  "text": "We adopted a greyhound and he sleeps about twenty hours a day.",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "Made way too much dal, come grab a tub.",
+  "label": "offers",
+  "about": "dal"
+ },
+ {
+  "text": "Free to a good home: a cot, barely scratched, mattress included.",
+  "label": "offers",
+  "about": "cot"
+ },
+ {
+  "text": "That drummer at the wedding on Saturday was absolutely brilliant.",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "Portuguese sounds so lovely, doesn't it?",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "Can you believe it's nearly October already?",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "Oh, and if your kid wants to try the trumpet, there's an old one in my loft doing nothing.",
+  "label": "offers",
+  "about": "trumpet"
+ },
+ {
+  "text": "Speaking of fences, I've a few panels left over that you're welcome to.",
+  "label": "offers",
+  "about": "fence"
+ },
+ {
+  "text": "I've a chainsaw and the ticket to use it, shout if that fallen branch is bothering you.",
+  "label": "offers",
+  "about": "chainsaw"
+ },
+ {
+  "text": "Should you ever find yourself locked out, we hold a few spare blankets and a very comfortable sofa.",
+  "label": "offers",
+  "about": "sofa"
+ },
+ {
+  "text": "I used to volunteer at the animal shelter back in college.",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "Anyone fancy being my running partner on Tuesday nights? I never go on my own.",
+  "label": "needs",
+  "about": "partner"
+ },
+ {
+  "text": "I might take the van up to Scotland in July.",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "Happy to proofread anybody's job applications this month.",
+  "label": "offers",
+  "about": "proofreading"
+ },
+ {
+  "text": "Can one of you sparks tell me why my porch light keeps tripping the fuse?",
+  "label": "needs",
+  "about": "electrician"
+ },
+ {
+  "text": "Could somebody show me how to sharpen these chisels without ruining them?",
+  "label": "needs",
+  "about": "sharpening"
+ },
+ {
+  "text": "The wifi's been rubbish all week.",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "Whoever fixed the gate latch, it works a treat.",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "The soup at last week's supper had far too much pepper in it.",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "I finally learned to knit a sock heel, and I'm unreasonably proud.",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "Been dying to cook a big Keralan feast for a crowd, would anyone let me?",
+  "label": "wants to give",
+  "about": "cooking"
+ },
+ {
+  "text": "Who's got jam jars they aren't using? I'll take as many as you like.",
+  "label": "needs",
+  "about": "jar"
+ },
+ {
+  "text": "The plumber charged me ninety quid to tighten one nut.",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "Back in my day you just knocked on a door if you wanted sugar.",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "Bit of a long shot, but I do speak sign language if the club ever needs it.",
+  "label": "offers",
+  "about": "interpreting"
+ },
+ {
+  "text": "We're planning to redo the kitchen sometime next spring.",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "Ugh, my back is killing me after all that digging.",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "I want to pass on my beekeeping before my knees give out, so do ask if you're curious.",
+  "label": "wants to give",
+  "about": "beekeeping"
+ },
+ {
+  "text": "Would any kind neighbour be willing to feed our cat from the 3rd to the 10th?",
+  "label": "needs",
+  "about": "catsitter"
+ },
+ {
+  "text": "Just say the word and I'll set up your router for you.",
+  "label": "offers",
+  "about": "router"
+ },
+ {
+  "text": "Got a crate of paperbacks going spare, mostly crime.",
+  "label": "offers",
+  "about": "book"
+ },
+ {
+  "text": "If there's a spare folding table going, the bake sale would be very glad of it.",
+  "label": "needs",
+  "about": "table"
+ },
+ {
+  "text": "Wanted: one sturdy wheelbarrow for the allotment working party on the 9th.",
+  "label": "needs",
+  "about": "wheelbarrow"
+ },
+ {
+  "text": "I'd really like to volunteer a few mornings a week, does the food bank need hands?",
+  "label": "wants to give",
+  "about": "volunteer"
+ },
+ {
+  "text": "Courgettes are all gone, sorry folks.",
+  "label": "withdrawn",
+  "about": "courgette"
+ },
+ {
+  "text": "Y'all, my sewing machine finally died mid-hem, anybody got one I can use this weekend?",
+  "label": "needs",
+  "about": "sewing machine"
+ },
+ {
+  "text": "Did you hear the bakery on the corner is closing?",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "Dog walking available weekday lunchtimes, references on request.",
+  "label": "offers",
+  "about": "dog walking"
+ },
+ {
+  "text": "Help, I need two strong people to shift a piano down one flight of stairs.",
+  "label": "needs",
+  "about": "mover"
+ },
+ {
+  "text": "I borrowed a ladder once in 1998 and I still feel guilty about how I returned it.",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "Stuck on my tax return again and could really use a bookkeeper's eye on it.",
+  "label": "needs",
+  "about": "bookkeeper"
+ },
+ {
+  "text": "I'm after a lift to the hospital on Thursday morning, happy to pay for petrol.",
+  "label": "needs",
+  "about": "lift"
+ },
+ {
+  "text": "Lending tools is how friendships end, if you ask me.",
+  "label": "none",
+  "about": ""
+ },
+ {
+  "text": "Seedlings on the wall by number forty, help yourselves.",
+  "label": "offers",
+  "about": "seedling"
+ },
+ {
+  "text": "I'm desperate for a pattern for a child's waistcoat, size six, if one's lurking in a drawer.",
+  "label": "needs",
+  "about": "pattern"
+ },
+ {
+  "text": "As a qualified first aider, I am glad to cover the fête should the organisers wish.",
+  "label": "offers",
+  "about": "first aid"
+ }
+]

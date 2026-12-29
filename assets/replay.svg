@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 716" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="20" role="img"><title>Four notes read twice. At first the program notices nothing in what Ines said. After it is taught a phrase, her old sentence becomes an offer and matches Kai’s request for a room.</title>
+<rect width="880" height="716" rx="20" fill="#0f1012"/>
+<text x="44" y="54" fill="#f1efe8" font-weight="700">The file</text>
+<text x="478" y="54" fill="#f1efe8" font-weight="700">First</text>
+<text x="668" y="54" fill="#f1efe8" font-weight="700">After the</text>
+<text x="668" y="80" fill="#f1efe8" font-weight="700">lesson</text>
+<text x="44" y="128" fill="#b4b8c1">6 May</text>
+<text x="44" y="156" fill="#f1efe8">Ines: If you ever need a room to</text>
+<text x="44" y="184" fill="#f1efe8">rehearse in, our studio is</text>
+<text x="44" y="212" fill="#f1efe8">usually empty on Sundays.</text>
+<text x="478" y="170" fill="#ffaab3">nothing</text>
+<text x="668" y="170" fill="#b9a4ff">gives room</text>
+<text x="44" y="252" fill="#b4b8c1">2 October</text>
+<text x="44" y="280" fill="#f1efe8">Kai: I’d love to play live music</text>
+<text x="44" y="308" fill="#f1efe8">for a silent film.</text>
+<text x="478" y="280" fill="#8fb8ff">gives music</text>
+<text x="668" y="280" fill="#8fb8ff">gives music</text>
+<text x="44" y="348" fill="#b4b8c1">19 October</text>
+<text x="44" y="376" fill="#f1efe8">Kai: I’m looking for a room to</text>
+<text x="44" y="404" fill="#f1efe8">rehearse in.</text>
+<text x="478" y="376" fill="#a8e2f0">needs room</text>
+<text x="668" y="376" fill="#a8e2f0">needs room</text>
+<text x="44" y="444" fill="#b4b8c1">23 October</text>
+<text x="44" y="472" fill="#f1efe8">Rae: We need a musician to play</text>
+<text x="44" y="500" fill="#f1efe8">for it.</text>
+<text x="478" y="472" fill="#a8e2f0">needs music</text>
+<text x="668" y="472" fill="#a8e2f0">needs music</text>
+<text x="44" y="546" fill="#b4b8c1">23 October</text>
+<text x="44" y="574" fill="#b9a4ff">> teach “if you ever need” as an</text>
+<text x="44" y="602" fill="#b9a4ff">offer</text>
+<path d="M620 273h14q12 0 12 12V453q0 12 -12 12H620" fill="none" stroke="#ffcf70" stroke-width="3" stroke-linecap="round"/>
+<path d="M810 163h14q12 0 12 12V357q0 12 -12 12H810" fill="none" stroke="#ffcf70" stroke-width="3" stroke-linecap="round"/>
+<path d="M810 273h28q12 0 12 12V453q0 12 -12 12H810" fill="none" stroke="#ffcf70" stroke-width="3" stroke-linecap="round"/>
+<text x="44" y="652" fill="#ffcf70">First reading: Kai and Rae</text>
+<text x="44" y="680" fill="#ffcf70">After the lesson: Kai and Ines, Kai and Rae</text>
+</svg>
